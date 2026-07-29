@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodata 3 Tampilan</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:30px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:15px;
+    color:#333;
+}
+
+/* Tampilan 1 - Card */
+.card{
+    width:300px;
+    background:white;
+    margin:20px auto;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin-top:20px;
+}
+
+.card h3{
+    margin:10px 0;
+}
+
+.card p{
+    margin-bottom:20px;
+    color:gray;
+}
+
+/* Tampilan 2 - Tabel */
+.table-container{
+    width:80%;
+    margin:40px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#3498db;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+    text-align:left;
+}
+
+/* Tampilan 3 - Profil Modern */
+.profile{
+    max-width:700px;
+    margin:40px auto;
+    background:white;
+    display:flex;
+    align-items:center;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.profile img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    margin-right:20px;
+}
+
+.profile-info h3{
+    margin-bottom:10px;
+    color:#2c3e50;
+}
+
+.profile-info p{
+    margin-bottom:8px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .profile{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .profile img{
+        margin-right:0;
+        margin-bottom:15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Tampilan 1 -->
+<h2>Tampilan Biodata Card</h2>
+<div class="card">
+    <img src="https://via.placeholder.com/120" alt="Foto">
+    <h3>Faiz Sana</h3>
+    <p>Pelajar</p>
+</div>
+
+<!-- Tampilan 2 -->
+<h2>Tampilan Biodata Tabel</h2>
+<div class="table-container">
+    <table>
+        <tr>
+            <th>Data</th>
+            <th>Keterangan</th>
+        </tr>
+        <tr>
+            <td>Nama</td>
+            <td>Faiz Sana</td>
+        </tr>
+        <tr>
+            <td>Tempat, Tanggal Lahir</td>
+            <td>Bandung, 01 Januari 2008</td>
+        </tr>
+        <tr>
+            <td>Alamat</td>
+            <td>Jawa Barat</td>
+        </tr>
+        <tr>
+            <td>Hobi</td>
+            <td>Membaca dan Coding</td>
+        </tr>
+    </table>
+</div>
+
+<!-- Tampilan 3 -->
+<h2>Tampilan Profil Modern</h2>
+<div class="profile">
+    <img src="https://via.placeholder.com/150" alt="Foto">
+    
+    <div class="profile-info">
+        <h3>Faiz Sana</h3>
+        <p><strong>Profesi:</strong> Pelajar</p>
+        <p><strong>Email:</strong> faiz@example.com</p>
+        <p><strong>Alamat:</strong> Jawa Barat</p>
+        <p><strong>Hobi:</strong> Coding, Membaca, Gaming</p>
+    </div>
+</div>
+
+</body>
+</html>
